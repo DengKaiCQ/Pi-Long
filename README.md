@@ -49,6 +49,8 @@ Colors: blue = first, yellow = second, gray = third.
 
 ### **Updates**
 
+`[30 Nov 2026]` We have replease VGGT-Long++, and it is also built by Pi3. Check it out if you've interested in! ([Project Page](https://ruixu15.github.io/vggt-long-plus-plus/), [Paper](https://arxiv.org/abs/2611.41137), [Code](https://github.com/ruixu15/vggt-long-plus-plus))
+
 `[17 Apr 2026]` Uploaded the experiment Excel file to make it easier for the community to Ctrl C+V.
 
 `[16 Apr 2026]` 1. The `Pi3X` model was supported; 2. `Pi-Long` now achieves a running speed of `~8 FPS` on KITTI (504x154), by integrating the GPU-accelerated code from `DA3-Streaming`. 3. Bugs fixed; 4. Readme with detailed experiments; 5. If your **CPU memory** is large enough, you can now choose to store intermediate results on the **CPU memory** instead of on the **disk** to accelerate the algorithm.
